@@ -1,3 +1,6 @@
+## Database Name
+Current database name is **wellcheck**
+
 ## tblLogs
 Database of all error logs that occurred when trying to parse the JSON POST
 
